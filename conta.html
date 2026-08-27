@@ -1,0 +1,163 @@
+```html
+<!DOCTYPE html>
+<html lang="pt_br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Conta</title>
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+<body>
+
+    <div id="login">
+
+        <h1>Conta</h1>
+
+        <a href="index.html">Home</a>
+
+        <br>
+        <br>
+        <br>
+
+        <input type="text" id="nomeLogin" placeholder="Nome de Usuário" required>
+        <br>
+        <br>
+        <input type="email" id="emaillogin" placeholder="E-mail" required>
+        <br>
+        <br>
+        <input type="password" id="senhaLogin" placeholder="Senha" required>
+        <br>
+        <br>
+        <input type="number" id="telefoneLogin" placeholder="(31) 99999-9999" required>
+        <br>
+        <br>
+        <button onclick="entrar()">Entrar</button>
+
+        <p>
+            Não tem uma conta?
+            <a href="#" onclick="mostrarCadastro()">Criar conta</a>
+        </p>
+
+    </div>
+
+
+    <div id="cadastro">
+
+        <h1>Criar conta</h1>
+
+        <a href="index.html">Home</a>
+        <br>
+        <br>
+        <input type="text" id="nomeCadastro" placeholder="Nome de Usuário" required>
+        <br>
+        <br>
+        <input type="email" id="emailCadastro" placeholder="E-mail" required>
+        <br>
+        <br>
+        <input type="password" id="senhaCadastro" placeholder="Senha" required>
+        <br>
+        <br>
+        <input type="number" id="telefoneCadastro" placeholder="(31) 99999-9999" required>
+        <br>
+        <br>
+        <button onclick="cadastrar()">Criar conta</button>
+
+        <p>
+            Já possui uma conta?
+            <a href="#" onclick="mostrarLogin()">Entrar</a>
+        </p>
+
+    </div>
+
+
+    <div id="minhaConta">
+
+        <h1>MINHA CONTA</h1>
+
+
+            <div class="conteudoConta">
+
+                <div id="informacoesConta">
+
+                    <p>
+                        <strong>Nome:</strong>
+                        <span id="nomeUsuario"></span>
+                    </p>
+
+                    <p>
+                        <strong>E-mail:</strong>
+                        <span id="emailUsuario"></span>
+                    </p>
+
+                    <p>
+                        <strong>Telefone:</strong>
+                        <span id="telefoneUsuario"></span>
+                    </p>
+
+                </div>
+
+
+                <div id="agendamentos">
+
+                    <h2>Meus Agendamentos</h2>
+
+                    <p>
+                        <strong>Serviço:</strong>
+                        <span id="servicoAgendamento"></span>
+                    </p>
+
+                    <p>
+                        <strong>Nome:</strong>
+                        <span id="nomeAgendamento"></span>
+                    </p>
+
+                    <p>
+                        <strong>Telefone:</strong>
+                        <span id="telefoneAgendamento"></span>
+                    </p>
+
+                    <p>
+                        <strong>Idade:</strong>
+                        <span id="idadeAgendamento"></span>
+                    </p>
+
+                    <p>
+                        <strong>Data:</strong>
+                        <span id="dataAgendamento"></span>
+                    </p>
+
+                    <p>
+                        <strong>Horário:</strong>
+                        <span id="horarioAgendamento"></span>
+                    </p>
+
+                    <button onclick="removerAgendamento()">
+                        Remover agendamento
+                    </button>
+<br>
+<br>
+<br>
+<br>
+                <button onclick="sair()">
+                    Sair da conta
+                </button>
+
+
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="geral.js"></script>
+
+</body>
+
+</html>
+```
